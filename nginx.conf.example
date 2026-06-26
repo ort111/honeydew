@@ -1,0 +1,20 @@
+# Example nginx config for deploying the static site mirror on a server.
+# Copy honeydewlodge.com/ contents to /var/www/honeydewlodge.com/
+# then include or adapt this server block.
+
+server {
+    listen 80;
+    server_name honeydewlodge.com www.honeydewlodge.com;
+
+    root /var/www/honeydewlodge.com;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location ~* \.(css|js|jpg|jpeg|png|gif|ico|woff|woff2|ttf|eot|svg)$ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
+}

@@ -1,0 +1,150 @@
+::selection {
+background: #61b8fa;
+}
+
+.nav-wrapper {
+	background: #44a5ef;
+}
+
+.nav-border-container {
+	border-top: 1px solid #61b8fa;
+	border-bottom: 1px solid #61b8fa;
+}
+
+.nav-wrapper .sf-menu > li {
+	border-right: 1px solid #44a5ef;
+	border-top: 1px solid #44a5ef;
+	border-bottom: 1px solid #44a5ef;
+}
+.nav-wrapper .slicknav_nav > li {
+	border-bottom: 1px solid #44a5ef;
+}
+
+.nav-wrapper ul li a:hover, .nav-wrapper ul li.current-menu-item a, .nav-wrapper ul li.current_page_item a{
+	background: #61b8fa;
+}
+
+.sf-menu ul li {
+background: #44a5ef;
+}
+
+li.menu-item-has-children {
+	background: url(images/sub-menu-drop-icon-blue.png) no-repeat 95% 50%;
+}
+
+li.menu-item-has-children:hover {
+	background: #61b8fa url(images/sub-menu-close-icon-blue.png) no-repeat 95% 50%;
+}
+ .slicknav_nav li.menu-item-has-children:hover {
+	background: #61b8fa;
+}
+.slicknav_nav > li.menu-item-has-children:hover,  .nav-wrapper ul.sf-menu li.menu-item-has-children > a:hover, .slicknav_nav li.menu-item-has-children, .slicknav_nav ul li li > li,  .slicknav_nav > li.menu-item-has-children {
+	background: none;
+}
+/* nav ends */
+
+/* slider */
+.nivo-prevNav {
+	background: url('images/slider-nav-blue.png') no-repeat 0 0;
+}
+.nivo-nextNav {
+	background: url('images/slider-nav-blue.png') no-repeat -51px 0;
+}
+
+/* slider end */
+
+/* content */
+input#submit {
+	-moz-box-shadow:inset 0px 1px 0px 0px #add7f9;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #add7f9;
+	box-shadow:inset 0px 1px 0px 0px #add7f9;
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #93cefb), color-stop(1, #5fb6f7) );
+	background:-moz-linear-gradient( center top, #93cefb 5%, #5fb6f7 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#93cefb', endColorstr='#5fb6f7');
+	background-color:#93cefb;
+	border:1px solid #44a5ef;
+	text-shadow:1px 1px 0px #93cefb;
+}
+input#submit:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #5fb6f7), color-stop(1, #93cefb) );
+	background:-moz-linear-gradient( center top, #5fb6f7 5%, #93cefb 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#5fb6f7', endColorstr='#93cefb');
+	background-color:#5fb6f7;
+}
+
+.content-container {
+	border-top: 6px solid #409be1;
+}
+.page-post-container-wrapper {
+border-top: 6px solid #409be1;
+}
+.feature-page-wt-thumb-container {
+	border-bottom: 3px solid #ccc;
+}
+a.wpanch {
+	color: #44a5ef !important;
+}
+a.wpanch:hover{
+	color: #fff !important;
+	background: #44a5ef;
+}
+.bottom-feature-textbox {
+	border-left: 5px solid #44a5ef;
+}
+code {
+color: #44a5ef;
+}
+/* content ends */
+
+/* footer */
+.footer ul li {
+	background: url('images/footer-li-icon-blue.png') no-repeat 0 6px;
+}
+.footer .searchform #searchsubmit {
+	background: #fff url('images/submit-icon-blue.png') center no-repeat;
+}
+.footer li.menu-item-has-children:hover {
+	background: url('images/footer-li-icon-blue.png') no-repeat 0 6px;
+}
+.footer-wrapper {
+border-top: 5px solid #409be1;
+}
+/* footer ends */
+
+/* sidebar */
+.sidebar .searchform #search, .sidebar .searchform #s {
+border: 1px solid #61b8fa;
+-moz-box-shadow: inset 0px 4px 1px 0px rgba(95,182,247,0.1);
+-webkit-box-shadow: inset 0px 4px 1px 0px rgba(95,182,247,0.1);
+box-shadow: inset 0px 4px 1px 0px rgba(95,182,247,0.1);
+}
+.sidebar .searchform #searchsubmit {
+background: #44a5ef url('images/sidebar-submit-btn-blue.png') center no-repeat;
+}
+.sidebar ul li {
+	background: url(images/sidebar-li-icon-blue.png) no-repeat 0 8px;
+}
+.sidebar li.menu-item-has-children:hover {
+	background: url(images/sidebar-li-icon-blue.png) no-repeat 0 8px;
+}
+.sidebar select {
+border: 1px solid #61b8fa;
+}
+/* sidebar */
+/* comment */
+.commentlist .comment-author img {
+border: 5px solid #44a5ef ;
+}
+.commentlist .reply a {
+background: #44a5ef ;
+}
+.nav-wrapper ul.sf-menu li.page_item_has_children > a:hover  {
+    background: #61b8fa url(images/sub-menu-close-icon-blue.png) no-repeat 95% 50%;
+}
+.nav-wrapper ul.sf-menu li.page_item_has_children > a  {
+    background: #44a5ef url(images/sub-menu-close-icon-blue.png) no-repeat 95% 50%;
+}
+li.menu-item-has-children:hover, li.page_item_has_children:hover {
+background: #44a5ef url(images/sub-menu-close-icon-blue.png) no-repeat 95% 50%;
+}
+/* comment */
